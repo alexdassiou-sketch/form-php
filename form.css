@@ -1,0 +1,117 @@
+/* form.css - Example form styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+}
+
+.form-container h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #1f3a5a;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #3a4a63;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #d7dde5;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 1rem;
+    color: #2b3441;
+    background: #fbfcfe;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #5b8def;
+    box-shadow: 0 0 0 3px rgba(91, 141, 239, 0.15);
+}
+
+.form-group textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+button[type="submit"] {
+    display: inline-block;
+    background: #3f76ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background: #315fdd;
+    transform: translateY(-1px);
+}
+
+.error-list,
+.success-message,
+.result-message {
+    margin: 0 0 20px;
+    padding: 16px 18px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+.error-list {
+    background: #ffe6e6;
+    border: 1px solid #ffb3b3;
+    color: #912d2d;
+}
+
+.success-message {
+    background: #e9f9eb;
+    border: 1px solid #8fce95;
+    color: #2f6d3b;
+}
+
+.result-message p {
+    margin: 10px 0;
+}
+
+@media (max-width: 640px) {
+    .form-container {
+        margin: 20px;
+        padding: 22px;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+    }
+}
